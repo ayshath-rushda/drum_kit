@@ -1,0 +1,27 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-color: #283149;
+    color: #DBEDF3;
+}
+h1{
+    font-size: 4rem;
+    margin-top: 50px;
+}
+.drum{
+    font-size: 2rem;
+    margin: 20px;
+    padding: 20px 40px;
+    border: none;
+    border-radius: 10px;
+    background-color: #404B69;
+    color: #DBEDF3;
+    cursor: pointer;
+    box-shadow: 0 5px #283149;
+}
+.pressed{
+    box-shadow: 0 2px #283149;
+    transform: translateY(4px);
+    background-color: #DA0463;
+
+}
